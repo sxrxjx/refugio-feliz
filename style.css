@@ -6,3 +6,187 @@ Author URI: https://www.sxrxjx.es/
 Description: Tema personalizado para Refugio Feliz. Responsive y amigable.
 Version: 1.0
 */
+
+:root{
+    --primary-color : #75d3db;
+    --secondary-color: #0b4a5e;
+    --secondary-darker: #052029;
+    --terciary-color: #ffffff;
+    --primary-font: "Rubik Bubbles",system-ui;
+    --secondary-font: "Zalando Sans Expanded", sans-serif;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+ul{
+    margin: 0;
+    padding: 0;
+    list-style:none;
+}
+
+a{
+    font-family: var(--primary-font);
+    text-decoration: none;
+    color:var(--secondary-color);
+    &:hover{
+        color:var(--primary-darker);
+        
+    }
+}
+
+header#header{
+   padding: 50px 0;
+    #caja-logo{
+        width: 30%;
+        margin-bottom: 20px;
+    }
+    .menu-responsive{
+        display:none;
+    }
+    #caja-menu{
+
+        .menu-principal{
+        display:block;
+        ul{
+            display: flex;
+            gap: 20px; 
+            li{
+                display: flex;
+                align-items: center;
+                a{
+
+                }
+            }
+            li:last-child{
+                a{
+                    background-color: var(--primary-color);
+                    color: var(--secondary-color);
+                    border: solid 2px var(--primary-color);
+                    border-radius: 100px;
+                    padding: 3px 15px;
+                    font-family: var(--primary-font);
+                    
+                    cursor: pointer;
+
+                    transform: rotate(5deg);
+                    display: inline-block;
+                    transition: transform 0.2s ease;
+
+                    &:hover{
+                        background-color: transparent;
+                        border: solid 2px var(--primary-color);
+                        color: var(--primary-color);
+                        transform: rotate(0deg) scale(1.05);
+
+                    } 
+
+                    
+                }
+            }
+
+            a:hover{
+                border-bottom: solid 2px var(--primary-darker);
+            }
+        }
+    }
+    }
+    
+
+
+}
+
+footer#footer{
+    width: 100%;
+    padding:50px 0;
+    display: flex;
+    flex-direction: row;
+    background-color: var(--primary-color);
+    justify-content: space-around;
+    align-items: center;
+
+    #widget_contacto{
+        
+        #block-12 , #block-13{
+            p{
+                color: var(--secondary-color);
+                margin: 0;
+                padding: 0;
+            }
+            
+            font-size: 2.6rem;
+            font-family: var(--primary-font);
+            line-height: 100%;
+        }
+        #block-8{
+            margin-top: 20px;
+            font-family: var(--secondary-font);
+            #wpforms-form-15{
+                .wpforms-field-row-block , .wpforms-field{
+                    display: flex;
+                    flex-direction: column;
+                    
+                    input , textarea{
+                        border: none;
+                        border-radius: 100px;
+                        margin-bottom: 10px;
+                        
+                    }
+                    label{
+                            font-size: 1.5rem;
+                        }
+                }
+
+                .wpforms-field-row-block{
+                    margin-bottom: 10px;
+                    label{
+                        color: var(--terciary-color);
+                    
+                        font-size: 0.7rem;
+                    }
+                    
+                }
+                .wpforms-submit-container{
+                    button{
+                        display: block;
+                        font-size: 1.2rem;
+                        border: none;
+                        border-radius: 100px;
+                        padding: 10px 40px;
+                        margin: 15
+                        px 0;
+                        background-color: var(--secondary-color);
+                        color: var(--primary-color);
+                        
+                    }
+                }
+            }
+        }
+    }
+    .menu-secundario{
+        text-align: end;
+        ul{
+            padding-right: 20px;
+            border-right: 2px solid var(--secondary-color);
+        }
+        a{
+            color:var(--secondary-color);
+            font-family: var(--secondary-font);
+            font-size: 1rem;
+            line-height: 190%;
+        
+            &:hover{
+                color:var(--secondary-darker);
+            }
+        }
+    }
+    .copy{
+        text-align: center;
+        margin-top: 20px;
+        font-size: 0.9rem;
+        color:var(--terciary-color)
+    }
+}
